@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Glass - Data
+data/raw/
+data/processed/
+
+# Glass - Database
+*.duckdb
+*.duckdb.wal
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
